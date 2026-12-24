@@ -6,7 +6,12 @@
     "url": "https://cursor.sh",
     "github": "",
     "docs": "https://cursor.sh/docs",
-    "tags": ["IDE", "AI Coding", "VS Code", "Composer"],
+    "tags": [
+      "IDE",
+      "AI Coding",
+      "VS Code",
+      "Composer"
+    ],
     "category": "AI IDEs",
     "pricing": "Free / $20 Pro",
     "isOpenSource": false,
@@ -15,7 +20,11 @@
     "stars": 45000,
     "views": 95000,
     "strength": "AI-first editor with full codebase context",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "windsurf",
@@ -24,7 +33,12 @@
     "url": "https://codeium.com/windsurf",
     "github": "",
     "docs": "https://docs.codeium.com/windsurf",
-    "tags": ["IDE", "Cascade", "Context", "AI"],
+    "tags": [
+      "IDE",
+      "Cascade",
+      "Context",
+      "AI"
+    ],
     "category": "AI IDEs",
     "pricing": "Free / Pro",
     "isOpenSource": false,
@@ -33,7 +47,11 @@
     "stars": 32000,
     "views": 71000,
     "strength": "Deep context-aware AI with Cascade",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "github-copilot",
@@ -42,7 +60,12 @@
     "url": "https://github.com/features/copilot",
     "github": "",
     "docs": "https://docs.github.com/en/copilot",
-    "tags": ["Copilot", "GitHub", "VS Code", "Autocomplete"],
+    "tags": [
+      "Copilot",
+      "GitHub",
+      "VS Code",
+      "Autocomplete"
+    ],
     "category": "AI Coding",
     "pricing": "$10/mo",
     "isOpenSource": false,
@@ -50,7 +73,11 @@
     "stars": 0,
     "views": 120000,
     "strength": "Best-in-class code autocomplete",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "v0-vercel",
@@ -59,7 +86,12 @@
     "url": "https://v0.dev",
     "github": "",
     "docs": "https://v0.dev/docs",
-    "tags": ["UI Generation", "React", "shadcn", "Tailwind"],
+    "tags": [
+      "UI Generation",
+      "React",
+      "shadcn",
+      "Tailwind"
+    ],
     "category": "AI UI Builders",
     "pricing": "Free tier / Premium",
     "isOpenSource": false,
@@ -68,7 +100,9 @@
     "stars": 18000,
     "views": 67000,
     "strength": "Instant React UI generation",
-    "platform": ["Web"]
+    "platform": [
+      "Web"
+    ]
   },
   {
     "id": "lovable",
@@ -77,7 +111,12 @@
     "url": "https://lovable.dev",
     "github": "",
     "docs": "https://docs.lovable.dev",
-    "tags": ["Fullstack", "React", "Supabase", "No-Code"],
+    "tags": [
+      "Fullstack",
+      "React",
+      "Supabase",
+      "No-Code"
+    ],
     "category": "AI UI Builders",
     "pricing": "Free / Premium",
     "isOpenSource": false,
@@ -86,7 +125,9 @@
     "stars": 12000,
     "views": 55000,
     "strength": "Full-stack app generation from prompts",
-    "platform": ["Web"]
+    "platform": [
+      "Web"
+    ]
   },
   {
     "id": "bolt-new",
@@ -95,7 +136,12 @@
     "url": "https://bolt.new",
     "github": "https://github.com/stackblitz-labs/bolt.diy",
     "docs": "https://bolt.new/docs",
-    "tags": ["Browser", "Fullstack", "Claude", "Deploy"],
+    "tags": [
+      "Browser",
+      "Fullstack",
+      "Claude",
+      "Deploy"
+    ],
     "category": "AI UI Builders",
     "pricing": "Free / Pro",
     "isOpenSource": true,
@@ -104,7 +150,9 @@
     "stars": 25000,
     "views": 82000,
     "strength": "Browser-based full-stack development",
-    "platform": ["Web"]
+    "platform": [
+      "Web"
+    ]
   },
   {
     "id": "langchain",
@@ -113,7 +161,12 @@
     "url": "https://langchain.com",
     "github": "https://github.com/langchain-ai/langchain",
     "docs": "https://python.langchain.com",
-    "tags": ["Framework", "RAG", "Chains", "Python"],
+    "tags": [
+      "Framework",
+      "RAG",
+      "Chains",
+      "Python"
+    ],
     "category": "Agent Frameworks",
     "pricing": "Open Source",
     "isOpenSource": true,
@@ -121,7 +174,10 @@
     "stars": 95000,
     "views": 88000,
     "strength": "Comprehensive LLM application framework",
-    "platform": ["Python", "JavaScript"]
+    "platform": [
+      "Python",
+      "JavaScript"
+    ]
   },
   {
     "id": "perplexity-ai",
@@ -130,7 +186,12 @@
     "url": "https://perplexity.ai",
     "github": "",
     "docs": "https://docs.perplexity.ai",
-    "tags": ["Search", "Research", "Real-time", "Citations"],
+    "tags": [
+      "Search",
+      "Research",
+      "Real-time",
+      "Citations"
+    ],
     "category": "AI Research",
     "pricing": "Free / $20 Pro",
     "isOpenSource": false,
@@ -139,7 +200,10 @@
     "stars": 0,
     "views": 75000,
     "strength": "Real-time AI search with citations",
-    "platform": ["Web", "Mobile"]
+    "platform": [
+      "Web",
+      "Mobile"
+    ]
   },
   {
     "id": "claude-ai",
@@ -148,7 +212,12 @@
     "url": "https://claude.ai",
     "github": "",
     "docs": "https://docs.anthropic.com",
-    "tags": ["LLM", "Coding", "Analysis", "Long Context"],
+    "tags": [
+      "LLM",
+      "Coding",
+      "Analysis",
+      "Long Context"
+    ],
     "category": "AI Research",
     "pricing": "Free / $20 Pro",
     "isOpenSource": false,
@@ -156,7 +225,10 @@
     "stars": 0,
     "views": 98000,
     "strength": "200K context, superior coding & analysis",
-    "platform": ["Web", "API"]
+    "platform": [
+      "Web",
+      "API"
+    ]
   },
   {
     "id": "chatgpt",
@@ -165,7 +237,12 @@
     "url": "https://chat.openai.com",
     "github": "",
     "docs": "https://help.openai.com",
-    "tags": ["AI Assistant", "LLM", "Coding", "OpenAI"],
+    "tags": [
+      "AI Assistant",
+      "LLM",
+      "Coding",
+      "OpenAI"
+    ],
     "category": "AI Research",
     "pricing": "Free / $20 Pro",
     "isOpenSource": false,
@@ -173,7 +250,11 @@
     "stars": 0,
     "views": 150000,
     "strength": "Advanced reasoning and broad capabilities",
-    "platform": ["Web", "Mobile", "Desktop"]
+    "platform": [
+      "Web",
+      "Mobile",
+      "Desktop"
+    ]
   },
   {
     "id": "gemini",
@@ -182,7 +263,12 @@
     "url": "https://gemini.google.com",
     "github": "",
     "docs": "https://ai.google.dev",
-    "tags": ["Multimodal", "Google AI", "LLM", "Long Context"],
+    "tags": [
+      "Multimodal",
+      "Google AI",
+      "LLM",
+      "Long Context"
+    ],
     "category": "AI Research",
     "pricing": "Free / $20 Pro",
     "isOpenSource": false,
@@ -191,7 +277,11 @@
     "stars": 0,
     "views": 120000,
     "strength": "Multimodal tasks and massive context window",
-    "platform": ["Web", "Mobile", "API"]
+    "platform": [
+      "Web",
+      "Mobile",
+      "API"
+    ]
   },
   {
     "id": "deepseek",
@@ -200,7 +290,12 @@
     "url": "https://chat.deepseek.com",
     "github": "https://github.com/deepseek-ai",
     "docs": "https://deepseek.com/docs",
-    "tags": ["Open Weights", "Coding", "Math", "LLM"],
+    "tags": [
+      "Open Weights",
+      "Coding",
+      "Math",
+      "LLM"
+    ],
     "category": "Open Source AI",
     "pricing": "Free / Pay per token",
     "isOpenSource": true,
@@ -209,7 +304,10 @@
     "stars": 65000,
     "views": 85000,
     "strength": "Coding and math specialization at lower cost",
-    "platform": ["Web", "API"]
+    "platform": [
+      "Web",
+      "API"
+    ]
   },
   {
     "id": "ollama",
@@ -218,7 +316,12 @@
     "url": "https://ollama.com",
     "github": "https://github.com/ollama/ollama",
     "docs": "https://ollama.com/docs",
-    "tags": ["Local AI", "Open Source", "Privacy", "Llama"],
+    "tags": [
+      "Local AI",
+      "Open Source",
+      "Privacy",
+      "Llama"
+    ],
     "category": "Open Source AI",
     "pricing": "Free",
     "isOpenSource": true,
@@ -227,7 +330,11 @@
     "stars": 110000,
     "views": 92000,
     "strength": "Run any LLM locally with privacy",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "kiro",
@@ -236,7 +343,12 @@
     "url": "https://kiro.ai",
     "github": "",
     "docs": "https://docs.kiro.ai",
-    "tags": ["IDE", "AI", "Agentic", "Editor"],
+    "tags": [
+      "IDE",
+      "AI",
+      "Agentic",
+      "Editor"
+    ],
     "category": "AI IDEs",
     "pricing": "Free / Pro",
     "isOpenSource": false,
@@ -245,7 +357,11 @@
     "stars": 18000,
     "views": 45000,
     "strength": "Agentic AI-native development",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "zed",
@@ -254,7 +370,12 @@
     "url": "https://zed.dev",
     "github": "https://github.com/zed-industries/zed",
     "docs": "https://zed.dev/docs",
-    "tags": ["Editor", "Rust", "AI", "Collaboration"],
+    "tags": [
+      "Editor",
+      "Rust",
+      "AI",
+      "Collaboration"
+    ],
     "category": "AI IDEs",
     "pricing": "Free",
     "isOpenSource": true,
@@ -263,7 +384,11 @@
     "stars": 52000,
     "views": 61000,
     "strength": "Blazing-fast Rust editor with AI",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "trae",
@@ -272,7 +397,12 @@
     "url": "https://trae.ai",
     "github": "",
     "docs": "https://docs.trae.ai",
-    "tags": ["IDE", "JetBrains", "AI", "Assistance"],
+    "tags": [
+      "IDE",
+      "JetBrains",
+      "AI",
+      "Assistance"
+    ],
     "category": "AI IDEs",
     "pricing": "Free",
     "isOpenSource": false,
@@ -281,7 +411,11 @@
     "stars": 8000,
     "views": 28000,
     "strength": "JetBrains AI-powered IDE",
-    "platform": ["Windows", "Mac", "Linux"]
+    "platform": [
+      "Windows",
+      "Mac",
+      "Linux"
+    ]
   },
   {
     "id": "same-dev",
@@ -290,7 +424,12 @@
     "url": "https://same.dev",
     "github": "",
     "docs": "https://same.dev/docs",
-    "tags": ["Fullstack", "Builder", "AI", "Hosting"],
+    "tags": [
+      "Fullstack",
+      "Builder",
+      "AI",
+      "Hosting"
+    ],
     "category": "AI UI Builders",
     "pricing": "Free / Pro",
     "isOpenSource": false,
@@ -299,7 +438,9 @@
     "stars": 6000,
     "views": 22000,
     "strength": "Full-stack generation with hosting",
-    "platform": ["Web"]
+    "platform": [
+      "Web"
+    ]
   },
   {
     "id": "aider",
@@ -308,7 +449,13 @@
     "url": "https://aider.chat",
     "github": "https://github.com/Aider-AI/aider",
     "docs": "https://aider.chat/docs",
-    "tags": ["CLI", "Open Source", "Pair Programming", "Git", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Pair Programming",
+      "Git",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -317,7 +464,11 @@
     "stars": 44000,
     "views": 35000,
     "strength": "Git-native AI pair programming with any LLM — 100% free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "opencode",
@@ -326,7 +477,13 @@
     "url": "https://github.com/sst/opencode",
     "github": "https://github.com/sst/opencode",
     "docs": "https://github.com/sst/opencode",
-    "tags": ["CLI", "Open Source", "Multi-Provider", "Offline", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Multi-Provider",
+      "Offline",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -335,7 +492,11 @@
     "stars": 162000,
     "views": 41000,
     "strength": "75+ LLM providers, offline, completely free and unlimited",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "cline",
@@ -344,7 +505,13 @@
     "url": "https://cline.bot",
     "github": "https://github.com/cline/cline",
     "docs": "https://docs.cline.bot",
-    "tags": ["IDE", "VS Code", "Open Source", "MCP", "Free"],
+    "tags": [
+      "IDE",
+      "VS Code",
+      "Open Source",
+      "MCP",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -353,7 +520,11 @@
     "stars": 61000,
     "views": 48000,
     "strength": "Any model, Plan/Act oversight, MCP tools — unlimited free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "opencode-cli-tool",
@@ -362,7 +533,13 @@
     "url": "https://all-hands.dev",
     "github": "https://github.com/All-Hands-AI/OpenHands",
     "docs": "https://docs.all-hands.dev",
-    "tags": ["Autonomous", "Open Source", "Docker", "PR", "Free"],
+    "tags": [
+      "Autonomous",
+      "Open Source",
+      "Docker",
+      "PR",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -371,7 +548,11 @@
     "stars": 74000,
     "views": 72000,
     "strength": "Full autonomous dev in Docker — completely free and unlimited",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "goose",
@@ -380,7 +561,13 @@
     "url": "https://block.github.io/goose",
     "github": "https://github.com/block/goose",
     "docs": "https://block.github.io/goose/docs",
-    "tags": ["Automation", "Rust", "Open Source", "MCP", "Free"],
+    "tags": [
+      "Automation",
+      "Rust",
+      "Open Source",
+      "MCP",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -389,7 +576,11 @@
     "stars": 45000,
     "views": 26000,
     "strength": "Rust-based automation with YAML recipes — unlimited free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "continue-dev",
@@ -398,7 +589,13 @@
     "url": "https://continue.dev",
     "github": "https://github.com/continuedev/continue",
     "docs": "https://docs.continue.dev",
-    "tags": ["VS Code", "JetBrains", "Open Source", "Customizable", "Free"],
+    "tags": [
+      "VS Code",
+      "JetBrains",
+      "Open Source",
+      "Customizable",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -407,7 +604,11 @@
     "stars": 33000,
     "views": 38000,
     "strength": "Any LLM backend, VS Code & JetBrains — completely free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "tabby",
@@ -416,7 +617,13 @@
     "url": "https://tabby.tabbyml.com",
     "github": "https://github.com/TabbyML/tabby",
     "docs": "https://tabby.tabbyml.com/docs",
-    "tags": ["Self-hosted", "Privacy", "Open Source", "Team", "Free"],
+    "tags": [
+      "Self-hosted",
+      "Privacy",
+      "Open Source",
+      "Team",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -425,7 +632,11 @@
     "stars": 33000,
     "views": 29000,
     "strength": "Self-hosted team code completion — unlimited and private",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "shell-gpt",
@@ -434,7 +645,13 @@
     "url": "https://github.com/TheR1D/shell_gpt",
     "github": "https://github.com/TheR1D/shell_gpt",
     "docs": "https://github.com/TheR1D/shell_gpt",
-    "tags": ["CLI", "Open Source", "Shell", "Commands", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Shell",
+      "Commands",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -443,7 +660,11 @@
     "stars": 18000,
     "views": 15000,
     "strength": "Natural language to shell commands — free and unlimited",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "gpt-engineer",
@@ -452,7 +673,13 @@
     "url": "https://github.com/gpt-engineer-org/gpt-engineer",
     "github": "https://github.com/gpt-engineer-org/gpt-engineer",
     "docs": "https://github.com/gpt-engineer-org/gpt-engineer",
-    "tags": ["CLI", "Open Source", "Code Gen", "Fullstack", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Code Gen",
+      "Fullstack",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -461,7 +688,11 @@
     "stars": 52000,
     "views": 34000,
     "strength": "Generate full codebases from specs — 100% free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "mentat",
@@ -470,7 +701,13 @@
     "url": "https://mentat.ai",
     "github": "https://github.com/AbanteAI/mentat",
     "docs": "https://mentat.ai/docs",
-    "tags": ["CLI", "Open Source", "Planning", "Coding", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Planning",
+      "Coding",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -479,7 +716,11 @@
     "stars": 14000,
     "views": 12000,
     "strength": "CLI-based planning and coding — free and unlimited",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "gorilla-cli",
@@ -488,7 +729,13 @@
     "url": "https://github.com/gorilla-llm/gorilla-cli",
     "github": "https://github.com/gorilla-llm/gorilla-cli",
     "docs": "https://github.com/gorilla-llm/gorilla-cli",
-    "tags": ["CLI", "Open Source", "LLM", "API", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "LLM",
+      "API",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -497,7 +744,11 @@
     "stars": 12000,
     "views": 10000,
     "strength": "LLM-powered command gen and API discovery — free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "butterfish",
@@ -506,7 +757,13 @@
     "url": "https://github.com/butterfish/butterfish",
     "github": "https://github.com/butterfish/butterfish",
     "docs": "https://github.com/butterfish/butterfish",
-    "tags": ["CLI", "Open Source", "Terminal", "Review", "Free"],
+    "tags": [
+      "CLI",
+      "Open Source",
+      "Terminal",
+      "Review",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -515,7 +772,11 @@
     "stars": 8000,
     "views": 7000,
     "strength": "AI-powered terminal with code review — free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "warp",
@@ -524,7 +785,13 @@
     "url": "https://www.warp.dev",
     "github": "",
     "docs": "https://docs.warp.dev",
-    "tags": ["Terminal", "Rust", "Modern", "AI", "Free"],
+    "tags": [
+      "Terminal",
+      "Rust",
+      "Modern",
+      "AI",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": false,
@@ -533,7 +800,11 @@
     "stars": 25000,
     "views": 35000,
     "strength": "AI-powered modern terminal — free unlimited AI",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "wave-terminal",
@@ -542,7 +813,13 @@
     "url": "https://www.waveterm.dev",
     "github": "https://github.com/wavetermdev/waveterm",
     "docs": "https://www.waveterm.dev/docs",
-    "tags": ["Terminal", "Open Source", "Rich UI", "Notebooks", "Free"],
+    "tags": [
+      "Terminal",
+      "Open Source",
+      "Rich UI",
+      "Notebooks",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -551,7 +828,11 @@
     "stars": 15000,
     "views": 12000,
     "strength": "Open-source terminal with AI notebooks — free",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "twinny",
@@ -560,7 +841,13 @@
     "url": "https://twinny.dev",
     "github": "https://github.com/rjmacarthy/twinny",
     "docs": "https://twinny.dev/docs",
-    "tags": ["Local", "Privacy", "Open Source", "VS Code", "Free"],
+    "tags": [
+      "Local",
+      "Privacy",
+      "Open Source",
+      "VS Code",
+      "Free"
+    ],
     "category": "CLI Coding Tools",
     "pricing": "Free",
     "isOpenSource": true,
@@ -569,7 +856,11 @@
     "stars": 10000,
     "views": 9000,
     "strength": "Local Copilot alternative — completely free and private",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "codeium",
@@ -578,7 +869,13 @@
     "url": "https://codeium.com",
     "github": "",
     "docs": "https://docs.codeium.com",
-    "tags": ["Completion", "Search", "Multi-language", "IDE", "Free"],
+    "tags": [
+      "Completion",
+      "Search",
+      "Multi-language",
+      "IDE",
+      "Free"
+    ],
     "category": "AI Coding",
     "pricing": "Free",
     "isOpenSource": false,
@@ -587,7 +884,11 @@
     "stars": 0,
     "views": 25000,
     "strength": "Free AI code completion — unlimited for individual devs",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "sourcegraph-cody",
@@ -596,7 +897,13 @@
     "url": "https://sourcegraph.com/cody",
     "github": "https://github.com/sourcegraph/cody",
     "docs": "https://docs.sourcegraph.com/cody",
-    "tags": ["Sourcegraph", "Codebase", "Answers", "Open Source", "Free"],
+    "tags": [
+      "Sourcegraph",
+      "Codebase",
+      "Answers",
+      "Open Source",
+      "Free"
+    ],
     "category": "AI Coding",
     "pricing": "Free",
     "isOpenSource": true,
@@ -605,7 +912,11 @@
     "stars": 20000,
     "views": 18000,
     "strength": "Deep codebase understanding AI — free and unlimited",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "tabnine",
@@ -614,7 +925,13 @@
     "url": "https://www.tabnine.com",
     "github": "",
     "docs": "https://www.tabnine.com/docs",
-    "tags": ["Completion", "IDE", "Multi-language", "AI", "Free"],
+    "tags": [
+      "Completion",
+      "IDE",
+      "Multi-language",
+      "AI",
+      "Free"
+    ],
     "category": "AI Coding",
     "pricing": "Free",
     "isOpenSource": false,
@@ -623,7 +940,11 @@
     "stars": 0,
     "views": 15000,
     "strength": "90+ languages, all IDEs — unlimited free completions",
-    "platform": ["Mac", "Linux", "Windows"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   },
   {
     "id": "blackbox-ai",
@@ -632,7 +953,13 @@
     "url": "https://www.blackbox.ai",
     "github": "",
     "docs": "https://docs.blackbox.ai",
-    "tags": ["Autocomplete", "Search", "Chat", "Free", "AI"],
+    "tags": [
+      "Autocomplete",
+      "Search",
+      "Chat",
+      "Free",
+      "AI"
+    ],
     "category": "AI Coding",
     "pricing": "Free",
     "isOpenSource": false,
@@ -641,6 +968,40 @@
     "stars": 0,
     "views": 20000,
     "strength": "100M+ repo search — unlimited free AI coding",
-    "platform": ["Mac", "Linux", "Windows", "Web"]
+    "platform": [
+      "Mac",
+      "Linux",
+      "Windows",
+      "Web"
+    ]
+  },
+  {
+    "id": "health-vietnam",
+    "name": "Health Vietnam MCP",
+    "description": "Free zero-auth Remote MCP server (12 read-only tools) and public clinical reference hub with 60 browser-private calculators (60/60 via MCP), 52 specialty quizzes, 5 SKILL.md packs, and 134,700+ Vietnam medical facilities (Zero-PHI, educational only).",
+    "url": "https://healthvietnam.com",
+    "github": "https://github.com/healthvietnam/healthvietnam.com",
+    "docs": "https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp",
+    "tags": [
+      "MCP Server",
+      "Healthcare",
+      "Clinical Calculators",
+      "Skills",
+      "Zero-Auth"
+    ],
+    "category": "AI Research",
+    "pricing": "Free",
+    "isOpenSource": false,
+    "isFeatured": false,
+    "isTrending": false,
+    "stars": 7,
+    "views": 0,
+    "strength": "Zero-auth Remote MCP (12 read-only tools, 60 calculators) + Zero-PHI clinical hub",
+    "platform": [
+      "Web",
+      "Mac",
+      "Linux",
+      "Windows"
+    ]
   }
 ]
